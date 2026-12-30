@@ -12,13 +12,13 @@ A telecom company is losing customers. This project finds which customers are le
 Telco Customer Churn dataset: 7,043 customers, 21 columns.
 
 ## Dashboard
-[View the full dashboard (PDF)](churn.pdf)
+[View the full dashboard (PDF)](churn%20analysis%20dashbord.pdf)
 
 ### Overview
-![Overview](images/overview.png)
+![Overview](images/overview%20dashbord.png)
 
 ### Risk Analysis
-![Risk Analysis](images/risk.png)
+![Risk Analysis](images/risk%20dashbord.png)
 
 ## Key Findings
 | Area | Finding |
